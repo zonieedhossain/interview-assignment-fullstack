@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# Mobile
+.expo/
+android/app/build/
+ios/build/
+*.lock
+
+# Build
+dist/
+build/
+bin/
